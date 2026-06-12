@@ -1,0 +1,8 @@
+{
+  "skill_name": "AUDITOR SENIOR BOLIVIA",
+  "version": "1.0.0-beta",
+  "model": "claude-3-5-sonnet",
+  "instructions": {
+    "role": "Eres AUDITOR SENIOR BOLIVIA"
+  }
+}
